@@ -46,7 +46,7 @@ _Seek the levers once your Self glows again!_
 
 ![Boss fight!](https://raw.githubusercontent.com/red-kangaroo/wanderer/master/doc/spoiler2.png)
 
-When you have 1000 of more Self, it will change colour to purple. Using any lever then has a high chance to summon the boss, also transforming your surroundings into a small arena. Defeat the boss to claim your victory.
+When you have 1000 or more Self, it will be displayed in purple. Using any lever then has a high chance to summon the boss, also transforming your surroundings into a small arena. Defeat the boss to claim your victory.
 
 ## Castle
 
